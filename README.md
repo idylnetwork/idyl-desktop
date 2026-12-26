@@ -4,8 +4,8 @@ Installers for IDYL Desktop, the app for IDYL, a private AI network. Download fr
 [Releases](https://github.com/idylnetwork/idyl-desktop/releases/latest) or from
 [idylnetwork.com/download.html](https://idylnetwork.com/download.html), which also has install steps.
 
-This is a beta. The installers are not yet signed by Apple or Microsoft. During the beta a new account starts at $0
-and balance is added on request from inside the app.
+This is a beta. The installers are not yet signed by Apple or Microsoft. A new account starts at $0,
+and you top it up yourself with crypto, in the app or on the website.
 
 ## What IDYL verifies
 
